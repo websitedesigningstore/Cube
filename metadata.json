@@ -1,0 +1,7 @@
+{
+  "name": "Hand-Gesture-Cube-Demo",
+  "description": "A real-time 3D interaction demo using MediaPipe Hands and Three.js. Control a 3D cube using pinch, scale, and rotation gestures via your webcam.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
